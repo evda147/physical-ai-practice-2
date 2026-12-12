@@ -1,0 +1,6 @@
+experiment,iterations,final_mean_reward,successes,episodes,success_rate_pct,grasps,training_seconds,delta_mean_reward,delta_success_pp,checkpoint
+baseline,1001,1008.99,1,10,10,10,1522.67,0,0,model_1000.pt
+max_iters_500,500,1189.44,8,10,80,10,722.43,180.45,70,model_499.pt
+box_target_strong,1001,1058.37,0,10,0,0,1493.90,49.38,-10,model_1000.pt
+qpos_strong,1001,4524.16,0,10,0,0,1332.59,3515.17,-10,model_1000.pt
+box_target_weak,1001,650.12,0,10,0,0,1473.92,-358.87,-10,model_1000.pt
